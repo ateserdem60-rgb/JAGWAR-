@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JAGWARI | Luxury Fashion Store</title>
+    <meta
+      name="description"
+      content="Midyat JAGWARI erkek giyim mağazası. Dünya markaları, premium t-shirt, ayakkabı ve gömlek koleksiyonları."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="JAGWARI ana sayfa">
+        <img src="assets/jagwari-profile.jpg" alt="JAGWARI logo" />
+        <span>
+          <strong>JAGWARI</strong>
+          <small>Men's Luxury Fashion</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Ana menü">
+        <a href="#collection">Koleksiyon</a>
+        <a href="#atelier">Stil</a>
+        <a href="#visit">Mağaza</a>
+        <a href="#admin" class="admin-link">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <picture>
+          <source
+            media="(max-width: 720px)"
+            srcset="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=82"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1800&q=88"
+            alt="Premium ve lüks erkek giyim mağazası iç mekanı"
+          />
+        </picture>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Midyat'ta premium erkek giyim</p>
+          <h1>JAGWARI</h1>
+          <p class="hero-copy">
+            Dünya markaları, premium t-shirtler, sneaker koleksiyonları ve net kesimli gömleklerle lüks erkek stili.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#collection">Koleksiyonu İncele</a>
+            <a class="button secondary" href="tel:+905445103361">Telefon Et</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="collection" class="section collection-section">
+        <div class="section-heading">
+          <p class="eyebrow">Yeni sezon</p>
+          <h2>Luxury Men's Fashion Store</h2>
+          <p>T-shirt, ayakkabı ve gömlek koleksiyonunu admin panelinden güncelleyebileceğiniz seçili vitrin.</p>
+        </div>
+        <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="atelier" class="split-section">
+        <div class="split-media">
+          <img
+            src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1200&q=85"
+            alt="Premium erkek giyim koleksiyonunda siyah t-shirt ve gömlek stili"
+          />
+        </div>
+        <div class="split-copy">
+          <p class="eyebrow">JAGWARI men's edit</p>
+          <h2>Dünya markalarıyla güçlü, sade ve premium erkek stili.</h2>
+          <p>
+            Her ürün mağaza ekibinin kombin önerileriyle sunulur. Günlük premium t-shirtlerden
+            sneaker seçkisine, smart casual gömleklerden hafta sonu stiline kadar net bir koleksiyon.
+          </p>
+          <div class="feature-row">
+            <span>Dünya markaları seçkisi</span>
+            <span>T-shirt, ayakkabı ve gömlek koleksiyonu</span>
+            <span>23:00'e kadar açık</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="visit" class="section visit-section">
+        <div class="visit-card store-info">
+          <div class="store-card-head">
+            <img class="store-profile" src="assets/jagwari-profile.jpg" alt="JAGWARI profil fotoğrafı" />
+            <div>
+              <p class="eyebrow">Mağaza bilgileri</p>
+              <h2>JAGWARI Midyat</h2>
+              <span class="store-type">Luxury men's fashion store</span>
+            </div>
+          </div>
+          <div class="store-highlights" aria-label="Mağaza öne çıkan bilgileri">
+            <span><strong>5,0</strong> Puan</span>
+            <span><strong>9</strong> Yorum</span>
+            <span><strong>23:00</strong> Kapanış</span>
+          </div>
+          <dl>
+            <div>
+              <dt>Puan</dt>
+              <dd>5,0 / 5 · 9 yorum</dd>
+            </div>
+            <div>
+              <dt>Adres</dt>
+              <dd>Seyitler, Cumhuriyet Blv. 201/A, 47500 Midyat/Mardin</dd>
+            </div>
+            <div>
+              <dt>Telefon</dt>
+              <dd><a href="tel:+905445103361">0544 510 33 61</a></dd>
+            </div>
+            <div>
+              <dt>Çalışma saatleri</dt>
+              <dd>Açık · Kapanış saati: 23:00</dd>
+            </div>
+          </dl>
+          <div class="contact-actions">
+            <a
+              class="button primary"
+              target="_blank"
+              rel="noreferrer"
+              href="https://www.google.com/maps/search/?api=1&query=Seyitler%2C%20Cumhuriyet%20Blv.%20201%2FA%2C%2047500%20Midyat%2FMardin"
+            >
+              Yol Tarifi
+            </a>
+            <a class="button dark" href="https://wa.me/905445103361" target="_blank" rel="noreferrer">
+              WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="visit-card review-card">
+          <div class="review-glow">
+            <span class="score">5,0</span>
+            <span class="stars">★★★★★</span>
+          </div>
+          <h3>Midyat'ta yüksek puanlı erkek giyim mağazası</h3>
+          <p>
+            Dünya markaları, premium t-shirt, ayakkabı ve gömlek seçkisi için lüks mağaza deneyimi.
+          </p>
+          <a
+            class="button secondary review-button"
+            target="_blank"
+            rel="noreferrer"
+            href="https://www.google.com/maps/search/?api=1&query=Seyitler%2C%20Cumhuriyet%20Blv.%20201%2FA%2C%2047500%20Midyat%2FMardin"
+          >
+            Konumu Aç
+          </a>
+        </div>
+        <div class="map-panel" aria-label="JAGWARI Google Maps konumu">
+          <iframe
+            title="JAGWARI mağaza sokak görünümü - Cumhuriyet Blv. 201/A Midyat"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=JAGWARI%20Cumhuriyet%20Blv.%20201%2FA%20Midyat%20Mardin&layer=c&output=svembed"
+          ></iframe>
+          <a
+            class="map-touch-link"
+            target="_blank"
+            rel="noreferrer"
+            href="https://www.google.com/maps/search/?api=1&query=JAGWARI%20Cumhuriyet%20Blv.%20201%2FA%20Midyat%20Mardin"
+            aria-label="JAGWARI konumunu Google Maps'te aç"
+          >
+            <span>Google Maps’te Aç</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="admin" class="admin-section">
+        <div class="admin-shell">
+          <aside class="admin-sidebar">
+            <span class="admin-kicker">Supabase Admin</span>
+            <h2>Mağaza Paneli</h2>
+            <p>
+              Ürünleri ekleyin, düzenleyin ve vitrini yönetin. Supabase bilgileri girilmezse panel
+              tarayıcıda demo veriyle çalışır.
+            </p>
+            <div id="connectionStatus" class="status-badge">Demo mod</div>
+          </aside>
+
+          <div class="admin-workspace">
+            <form id="productForm" class="admin-form">
+              <input type="hidden" id="productId" />
+              <label>
+                Ürün adı
+                <input id="productName" type="text" placeholder="Premium logo t-shirt" required />
+              </label>
+              <label>
+                Kategori
+                <select id="productCategory">
+                  <option>T-Shirt</option>
+                  <option>Ayakkabı</option>
+                  <option>Gömlek</option>
+                  <option>Aksesuar</option>
+                </select>
+              </label>
+              <label>
+                Fiyat
+                <input id="productPrice" type="text" placeholder="2.900 TL" required />
+              </label>
+              <label>
+                Görsel URL
+                <input id="productImage" type="url" placeholder="https://..." required />
+              </label>
+              <label class="wide">
+                Açıklama
+                <textarea id="productDescription" rows="3" placeholder="Kısa vitrin açıklaması"></textarea>
+              </label>
+              <div class="form-actions">
+                <button class="button primary" type="submit">Kaydet</button>
+                <button class="button ghost" type="button" id="resetForm">Temizle</button>
+              </div>
+            </form>
+
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Ürün</th>
+                    <th>Kategori</th>
+                    <th>Fiyat</th>
+                    <th>İşlem</th>
+                  </tr>
+                </thead>
+                <tbody id="adminProductRows"></tbody>
+              </table>
+            </div>
+
+            <div class="supabase-note">
+              <strong>Supabase kurulumu:</strong>
+              <code>products</code> tablosu için kolonlar:
+              <code>id</code>, <code>name</code>, <code>category</code>, <code>price</code>,
+              <code>image</code>, <code>description</code>, <code>created_at</code>.
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>JAGWARI · Seyitler, Cumhuriyet Blv. 201/A, Midyat/Mardin</span>
+      <a href="tel:+905445103361">0544 510 33 61</a>
+    </footer>
+  </body>
+</html>
